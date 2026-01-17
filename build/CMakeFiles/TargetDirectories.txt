@@ -1,0 +1,13 @@
+/home/shang/projects/Krpc-main/build/CMakeFiles/edit_cache.dir
+/home/shang/projects/Krpc-main/build/CMakeFiles/rebuild_cache.dir
+/home/shang/projects/Krpc-main/build/src/CMakeFiles/krpc_core.dir
+/home/shang/projects/Krpc-main/build/src/CMakeFiles/edit_cache.dir
+/home/shang/projects/Krpc-main/build/src/CMakeFiles/rebuild_cache.dir
+/home/shang/projects/Krpc-main/build/example/CMakeFiles/edit_cache.dir
+/home/shang/projects/Krpc-main/build/example/CMakeFiles/rebuild_cache.dir
+/home/shang/projects/Krpc-main/build/example/callee/CMakeFiles/server.dir
+/home/shang/projects/Krpc-main/build/example/callee/CMakeFiles/edit_cache.dir
+/home/shang/projects/Krpc-main/build/example/callee/CMakeFiles/rebuild_cache.dir
+/home/shang/projects/Krpc-main/build/example/caller/CMakeFiles/client.dir
+/home/shang/projects/Krpc-main/build/example/caller/CMakeFiles/edit_cache.dir
+/home/shang/projects/Krpc-main/build/example/caller/CMakeFiles/rebuild_cache.dir

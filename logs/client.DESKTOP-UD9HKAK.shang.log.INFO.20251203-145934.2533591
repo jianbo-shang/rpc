@@ -1,0 +1,39 @@
+Log file created at: 2025/12/03 14:59:34
+Running on machine: DESKTOP-UD9HKAK
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+I1203 14:59:34.563992 2533591 KrpcLogger.h:15] Logger initialized: MyRPC
+I1203 14:59:34.568078 2533596 zookeeperutil.cc:57] [ZkClient][Start] zookeeper_init success
+I1203 14:59:34.568109 2533601 zookeeperutil.cc:57] [ZkClient][Start] zookeeper_init success
+I1203 14:59:34.568122 2533594 zookeeperutil.cc:57] [ZkClient][Start] zookeeper_init success
+I1203 14:59:34.568140 2533598 zookeeperutil.cc:57] [ZkClient][Start] zookeeper_init success
+I1203 14:59:34.568156 2533597 zookeeperutil.cc:57] [ZkClient][Start] zookeeper_init success
+I1203 14:59:34.568174 2533599 zookeeperutil.cc:57] [ZkClient][Start] zookeeper_init success
+I1203 14:59:34.568192 2533595 zookeeperutil.cc:57] [ZkClient][Start] zookeeper_init success
+I1203 14:59:34.568198 2533600 zookeeperutil.cc:57] [ZkClient][Start] zookeeper_init success
+I1203 14:59:34.568226 2533593 zookeeperutil.cc:57] [ZkClient][Start] zookeeper_init success
+I1203 14:59:34.568250 2533592 zookeeperutil.cc:57] [ZkClient][Start] zookeeper_init success
+I1203 14:59:34.570603 2533596 KrpcLogger.h:23] ip:127.0.0.1
+I1203 14:59:34.570616 2533596 KrpcLogger.h:23] port:8000
+I1203 14:59:34.570828 2533601 KrpcLogger.h:23] ip:127.0.0.1
+I1203 14:59:34.570835 2533601 KrpcLogger.h:23] port:8000
+I1203 14:59:34.571077 2533594 KrpcLogger.h:23] ip:127.0.0.1
+I1203 14:59:34.571084 2533594 KrpcLogger.h:23] port:8000
+I1203 14:59:34.572690 2533598 KrpcLogger.h:23] ip:127.0.0.1
+I1203 14:59:34.572696 2533598 KrpcLogger.h:23] port:8000
+I1203 14:59:34.572937 2533597 KrpcLogger.h:23] ip:127.0.0.1
+I1203 14:59:34.572944 2533597 KrpcLogger.h:23] port:8000
+I1203 14:59:34.573257 2533599 KrpcLogger.h:23] ip:127.0.0.1
+I1203 14:59:34.573266 2533599 KrpcLogger.h:23] port:8000
+I1203 14:59:34.574469 2533595 KrpcLogger.h:23] ip:127.0.0.1
+I1203 14:59:34.574479 2533595 KrpcLogger.h:23] port:8000
+I1203 14:59:34.575227 2533600 KrpcLogger.h:23] ip:127.0.0.1
+I1203 14:59:34.575235 2533600 KrpcLogger.h:23] port:8000
+I1203 14:59:34.575841 2533593 KrpcLogger.h:23] ip:127.0.0.1
+I1203 14:59:34.575847 2533593 KrpcLogger.h:23] port:8000
+I1203 14:59:34.576653 2533592 KrpcLogger.h:23] ip:127.0.0.1
+I1203 14:59:34.576660 2533592 KrpcLogger.h:23] port:8000
+I1203 14:59:34.650156 2533591 Kclient.cc:78] Total requests: 10000
+I1203 14:59:34.650166 2533591 Kclient.cc:79] Success count: 10000
+I1203 14:59:34.650166 2533591 Kclient.cc:80] Fail count: 0
+I1203 14:59:34.650167 2533591 Kclient.cc:81] Elapsed time: 0.0859564 seconds
+I1203 14:59:34.650183 2533591 Kclient.cc:82] QPS: 116338
